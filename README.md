@@ -35,7 +35,7 @@ python3 calculator.py --chats 40 --coding 20 --deep 5
 
 The script prices three strategies for a full year: stay on Free and top up the gap, subscribe to Power and top up the remainder, or subscribe to Maximum. Top-up packs are one-time invite-code refills (10B $7.99 · 15B $10.99 · 30B $16.99, no password required); the script searches for the cheapest pack combination that covers your annual gap, because three 30B packs beat nine 10B packs by a wide margin.
 
-Worked example at 1.62B/week: annual usage 84.2B, free allowance covers 5.2B, gap ≈ 79B. Three 30B packs cover it for **$50.97/year**, versus $1,200/year for Maximum. Even at a steady 3B/week — the Maximum cap itself — the gap after the free allowance is about 151B, roughly six 30B packs (~$102), still an order of magnitude below the subscription. Subscriptions buy convenience and predictable caps; they are rarely the cheapest way to buy raw tokens.
+Worked example at 1.62B/week: annual usage 84.2B, free allowance covers 5.2B, gap ≈ 79B. The cheapest covering combination (2×30B + 2×10B) costs **$49.96/year**, versus $1,200/year for Maximum. Even at a steady 3B/week — the Maximum cap itself — the gap after the free allowance is about 151B, roughly $90–100 of top-up packs, still an order of magnitude below the subscription. Subscriptions buy convenience and predictable caps; they are rarely the cheapest way to buy raw tokens.
 
 ## When a subscription is still the right call
 
